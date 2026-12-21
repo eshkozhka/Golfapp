@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Golf Buddy",
+    "slug": "golf-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "golfbuddy",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.golfbuddy.app"
+    },
+    "android": {
+      "package": "com.golfbuddy.app"
+    }
+  }
+}
